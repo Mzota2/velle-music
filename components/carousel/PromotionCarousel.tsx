@@ -156,7 +156,7 @@ export const PromotionCarousel: React.FC<PromotionCarouselProps> = ({
             />
           )} 
           {/* Gradient overlay using business branding colors */}
-          <div className="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/60 to-secondary/80" />
+          <div className="absolute inset-0 bg-gradient-to-br from-primary/80 via-primary/40 to-secondary/10" />
         </div>
 
         {/* Navigation Arrows - Always visible, outside animation */}
@@ -486,7 +486,7 @@ export const PromotionCarousel: React.FC<PromotionCarouselProps> = ({
             />
           )}
           {/* Gradient overlay using business branding colors */}
-          <div className="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/60 to-secondary/80" />
+          <div className="absolute inset-0 bg-gradient-to-b from-primary/80 via-primary/40 to-secondary/10" />
               </div>
 
         {/* Navigation Arrows - Always visible, outside animation */}
