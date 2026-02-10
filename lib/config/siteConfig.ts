@@ -18,7 +18,7 @@ export interface SiteConfig {
 export const SITE_CONFIG: SiteConfig = {
   appTitle: process.env.NEXT_PUBLIC_APP_TITLE || 'Vellemu Music',
   appDescription:
-    process.env.NEXT_PUBLIC_APP_DESCRIPTION || 'Your trusted online shopping destination for quality products and services',
+    process.env.NEXT_PUBLIC_APP_DESCRIPTION || 'Vellemu Music is a trusted destination for quality musical instruments and accessories, dedicated to inspiring creativity and supporting musicians at every level. We are committed to offering reliable products, expert guidance, and exceptional service that help artists bring their sound to life.',
   brandImageUrl:
     process.env.NEXT_PUBLIC_BRAND_IMAGE_URL || 'https://velle-music.vercel.app/logo.png',
   defaultBusinessName: process.env.NEXT_PUBLIC_DEFAULT_BUSINESS_NAME || 'Our Business',

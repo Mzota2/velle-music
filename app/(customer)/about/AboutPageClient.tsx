@@ -18,24 +18,24 @@ export default function AboutPageClient() {
 
   const coreValues = [
     {
-      icon: '💡',
-      title: 'Innovation',
-      description: 'Continuously pushing boundaries to develop groundbreaking solutions that redefine industry standards.',
+      icon: '🎵',
+      title: 'Musical Excellence',
+      description: 'Curating only the finest instruments and gear that inspire creativity and deliver exceptional sound quality.',
     },
     {
-      icon: '🛡️',
-      title: 'Integrity',
-      description: 'Operating with unwavering honesty, transparency, and ethical conduct in all our engagements.',
+      icon: '🎸',
+      title: 'Passion for Music',
+      description: 'Living and breathing music, ensuring every product we sell meets the needs of passionate musicians.',
     },
     {
-      icon: '⚙️',
-      title: 'Excellence',
-      description: 'Striving for the highest quality in products and services, always exceeding expectations.',
+      icon: '🎹',
+      title: 'Expert Craftsmanship',
+      description: 'Supporting artisans and brands that demonstrate superior craftsmanship and attention to musical detail.',
     },
     {
-      icon: '✓',
-      title: 'Customer Focus',
-      description: 'Prioritizing client needs and success, building lasting partnerships through dedicated support.',
+      icon: '🤝',
+      title: 'Musician Support',
+      description: 'Empowering musicians at every level with expert advice, quality instruments, and dedicated service.',
     },
   ];
 
